@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this research software package."
+title: "ForensicAgent-DARC: Dependency-Aware and Scope-Constrained Evidence Verification for Reliable LLM-Assisted Digital Forensics"
+type: software
+authors:
+  - family-names: Berwal
+    given-names: Krishan
+    affiliation: "National Forensic Sciences University, Nagpur, India"
+version: "0.1.0"
+repository-code: "https://github.com/dr-kk/ForensicAgent"
+url: "https://github.com/dr-kk/ForensicAgent/tree/main/TIFS-DARC"
+abstract: "A research framework for provenance-aware, dependency-discounted and scope-constrained forensic evidence verification using large language models and deterministic reasoning."
+keywords:
+  - digital forensics
+  - cyber security
+  - large language models
+  - evidence verification
+  - provenance
+  - source dependence
+  - selective classification
+  - trustworthy artificial intelligence
