@@ -1,0 +1,234 @@
+{
+  "status": "HYBRID_ABLATION_COMPLETE",
+  "models": 3,
+  "claims_per_model": 140,
+  "methods": 5,
+  "method_decisions": 2100,
+  "cached_judgments": 2541,
+  "new_llm_calls": 0,
+  "original_predictions_modified": false,
+  "independent_human_validation": false,
+  "input_prediction_hashes": {
+    "qwen2.5_7b": "1b973289e09a7ba8f1c92b8cbe0bfe43608a3f7a0179c5d3dc16f53d5530fe88",
+    "qwen2.5_3b": "bab908cb43da0f7253b4027c48624c19178ffb16905208ec1397db6a62e6490d",
+    "llama3.1_8b": "32e4bd460cd29b0df53d6d794b0277b003f6605c02cf4aa079212eb65c0eb86c"
+  },
+  "metrics": [
+    {
+      "model": "qwen2.5_7b",
+      "method": "RawVote",
+      "n": 140,
+      "correct": 37,
+      "accuracy": 0.2642857142857143,
+      "macro_f1": 0.17277635691957943,
+      "coverage": 0.8428571428571429,
+      "selective_risk": 0.7203389830508474,
+      "decisive_errors": 85,
+      "false_support_rate": 0.0
+    },
+    {
+      "model": "qwen2.5_7b",
+      "method": "DARC-gated",
+      "n": 140,
+      "correct": 111,
+      "accuracy": 0.7928571428571428,
+      "macro_f1": 0.7754856254856255,
+      "coverage": 0.4785714285714286,
+      "selective_risk": 0.22388059701492538,
+      "decisive_errors": 15,
+      "false_support_rate": 0.0380952380952381
+    },
+    {
+      "model": "qwen2.5_7b",
+      "method": "Hybrid-A",
+      "n": 140,
+      "correct": 132,
+      "accuracy": 0.9428571428571428,
+      "macro_f1": 0.9228012131237938,
+      "coverage": 0.5,
+      "selective_risk": 0.11428571428571428,
+      "decisive_errors": 8,
+      "false_support_rate": 0.0761904761904762
+    },
+    {
+      "model": "qwen2.5_7b",
+      "method": "Hybrid-B",
+      "n": 140,
+      "correct": 104,
+      "accuracy": 0.7428571428571429,
+      "macro_f1": 0.7335803545480964,
+      "coverage": 0.4714285714285714,
+      "selective_risk": 0.24242424242424243,
+      "decisive_errors": 16,
+      "false_support_rate": 0.0761904761904762
+    },
+    {
+      "model": "qwen2.5_7b",
+      "method": "TypedExactScope",
+      "n": 140,
+      "correct": 140,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.5,
+      "selective_risk": 0.0,
+      "decisive_errors": 0,
+      "false_support_rate": 0.0
+    },
+    {
+      "model": "qwen2.5_3b",
+      "method": "RawVote",
+      "n": 140,
+      "correct": 45,
+      "accuracy": 0.32142857142857145,
+      "macro_f1": 0.23579494128274617,
+      "coverage": 0.9285714285714286,
+      "selective_risk": 0.7230769230769231,
+      "decisive_errors": 94,
+      "false_support_rate": 0.8952380952380953
+    },
+    {
+      "model": "qwen2.5_3b",
+      "method": "DARC-gated",
+      "n": 140,
+      "correct": 67,
+      "accuracy": 0.4785714285714286,
+      "macro_f1": 0.3140118438221419,
+      "coverage": 0.32857142857142857,
+      "selective_risk": 0.782608695652174,
+      "decisive_errors": 36,
+      "false_support_rate": 0.34285714285714286
+    },
+    {
+      "model": "qwen2.5_3b",
+      "method": "Hybrid-A",
+      "n": 140,
+      "correct": 106,
+      "accuracy": 0.7571428571428571,
+      "macro_f1": 0.5758819471690759,
+      "coverage": 0.4785714285714286,
+      "selective_risk": 0.4626865671641791,
+      "decisive_errors": 31,
+      "false_support_rate": 0.29523809523809524
+    },
+    {
+      "model": "qwen2.5_3b",
+      "method": "Hybrid-B",
+      "n": 140,
+      "correct": 80,
+      "accuracy": 0.5714285714285714,
+      "macro_f1": 0.5068649192326802,
+      "coverage": 0.2642857142857143,
+      "selective_risk": 0.3783783783783784,
+      "decisive_errors": 14,
+      "false_support_rate": 0.09523809523809523
+    },
+    {
+      "model": "qwen2.5_3b",
+      "method": "TypedExactScope",
+      "n": 140,
+      "correct": 140,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.5,
+      "selective_risk": 0.0,
+      "decisive_errors": 0,
+      "false_support_rate": 0.0
+    },
+    {
+      "model": "llama3.1_8b",
+      "method": "RawVote",
+      "n": 140,
+      "correct": 44,
+      "accuracy": 0.3142857142857143,
+      "macro_f1": 0.2236360977036712,
+      "coverage": 0.8857142857142857,
+      "selective_risk": 0.7338709677419355,
+      "decisive_errors": 91,
+      "false_support_rate": 0.8666666666666667
+    },
+    {
+      "model": "llama3.1_8b",
+      "method": "DARC-gated",
+      "n": 140,
+      "correct": 77,
+      "accuracy": 0.55,
+      "macro_f1": 0.4245552873871458,
+      "coverage": 0.6928571428571428,
+      "selective_risk": 0.6391752577319587,
+      "decisive_errors": 62,
+      "false_support_rate": 0.5904761904761905
+    },
+    {
+      "model": "llama3.1_8b",
+      "method": "Hybrid-A",
+      "n": 140,
+      "correct": 106,
+      "accuracy": 0.7571428571428571,
+      "macro_f1": 0.5758819471690759,
+      "coverage": 0.4785714285714286,
+      "selective_risk": 0.4626865671641791,
+      "decisive_errors": 31,
+      "false_support_rate": 0.29523809523809524
+    },
+    {
+      "model": "llama3.1_8b",
+      "method": "Hybrid-B",
+      "n": 140,
+      "correct": 86,
+      "accuracy": 0.6142857142857143,
+      "macro_f1": 0.578969654799674,
+      "coverage": 0.5071428571428571,
+      "selective_risk": 0.4084507042253521,
+      "decisive_errors": 29,
+      "false_support_rate": 0.23809523809523808
+    },
+    {
+      "model": "llama3.1_8b",
+      "method": "TypedExactScope",
+      "n": 140,
+      "correct": 140,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "coverage": 0.5,
+      "selective_risk": 0.0,
+      "decisive_errors": 0,
+      "false_support_rate": 0.0
+    }
+  ],
+  "judgment_metrics": [
+    {
+      "model": "qwen2.5_7b",
+      "judgments": 847,
+      "scope_accuracy": 0.06965761511216056,
+      "stance_accuracy": 0.5430932703659976,
+      "same_scope_recall": 0.8428571428571429,
+      "false_same_rate": 0.03474903474903475,
+      "stance_accuracy_on_true_same_scope": 0.8857142857142857
+    },
+    {
+      "model": "qwen2.5_3b",
+      "judgments": 847,
+      "scope_accuracy": 0.8441558441558441,
+      "stance_accuracy": 0.09681227863046045,
+      "same_scope_recall": 0.4714285714285714,
+      "false_same_rate": 0.03474903474903475,
+      "stance_accuracy_on_true_same_scope": 0.5142857142857142
+    },
+    {
+      "model": "llama3.1_8b",
+      "judgments": 847,
+      "scope_accuracy": 0.08382526564344746,
+      "stance_accuracy": 0.19952774498229045,
+      "same_scope_recall": 0.9428571428571428,
+      "false_same_rate": 0.07722007722007722,
+      "stance_accuracy_on_true_same_scope": 0.5142857142857142
+    }
+  ],
+  "limitations": [
+    "Retrospective component ablation",
+    "Structured filesystem size claims only",
+    "Typed oracle correct by construction",
+    "Not independent forensic validation",
+    "Not general natural-language reasoning"
+  ]
+}

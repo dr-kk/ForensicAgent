@@ -1,0 +1,12 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.12,nodesep=.18,ranksep=.28,fontname="Helvetica",fontsize=11,compound=true];
+node [shape=box,style="rounded,filled",fillcolor="#F4F7FA",color="#607D94",fontname="Helvetica",fontsize=10,margin=".12,.08"];
+edge [color="#52677A",arrowsize=.65,fontname="Helvetica",fontsize=8];
+subgraph cluster_a {label="1. Source acquisition and bounded extraction"; color="#A7B8C7"; d4 [label="DFRWS Rhino Hunt\nD4"]; d5 [label="M57 Jean\nD5"]; manifest [label="Source manifest\nSHA-256, byte count"]; extract [label="Bounded extraction\nFilesystem, PCAP, registry, text"]; {rank=same;d4;d5;manifest} d4->extract;d5->extract;manifest->extract [style=dashed];}
+subgraph cluster_b {label="2. Provenance representation";color="#A7B8C7"; graphdb [label="SQLite evidence graph\n1,612 artifacts; 385,622 records"]; idx [label="FTS5 index"]; audit [label="Structural and\nretained-byte audit"]; {rank=same;graphdb;idx;audit} graphdb->idx;graphdb->audit [style=dashed];}
+extract->graphdb;
+subgraph cluster_c {label="3. Claim-specific verification";color="#A7B8C7"; packet [label="Preconstructed evidence packet"]; claim [label="Forensic claim"]; {rank=same;packet;claim} scope [label="Scope verifier\nTyped or LLM",fillcolor="#E3F0E8"]; stance [label="Stance verifier\nTyped or LLM",fillcolor="#E3F0E8"]; {rank=same;scope;stance} packet->scope;packet->stance;claim->scope;claim->stance; gate [label="Scope admission\nSAME retains stance; otherwise 0",fillcolor="#E3F0E8"]; scope->gate;stance->gate;}
+graphdb->packet [label="Graph-derived diagnostics"];
+subgraph cluster_d {label="4. Dependency-aware aggregation and decision";color="#A7B8C7"; canon [label="Canonicalize admitted observations"]; groups [label="Group by artifact digest\nCompute n, S, W"]; margin [label="Discounted normalized margin\nFixed discount in E8"]; calibration [label="Adaptive discount\nSeparate E6 synthetic calibration",style="rounded,dashed,filled"]; {rank=same;margin;calibration} canon->groups->margin;calibration->margin [style=dashed,label="E6 only"]; decision [label="Selective threshold"]; margin->decision; support [label="Supported (+1)",fillcolor="#E3F0E8"]; unknown [label="Unresolved (0)"]; contra [label="Contradicted (-1)",fillcolor="#F5E8DE"]; {rank=same;support;unknown;contra} decision->support;decision->unknown;decision->contra;}
+gate->canon;
+}

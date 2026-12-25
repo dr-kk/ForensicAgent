@@ -1,0 +1,7 @@
+Model,Method,Acc.,F1,Cov.,Risk
+Qwen2.5-7B,RawVote,75.00,68.82,72.00,33.33
+Qwen2.5-7B,DARC-gated,83.00,72.90,58.00,22.41
+Qwen2.5-3B,RawVote,63.00,46.46,59.00,38.98
+Qwen2.5-3B,DARC-gated,66.00,49.17,40.00,22.50
+Llama3.1-8B,RawVote,51.00,36.31,18.00,22.22
+Llama3.1-8B,DARC-gated,52.00,36.97,17.00,17.65

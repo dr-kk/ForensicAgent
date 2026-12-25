@@ -1,0 +1,9 @@
+Method,Acc.,F1,Cov.,Risk
+RawWeighted,61.91,62.14,64.89,28.29
+Canonical,61.93,62.16,64.88,28.28
+DARC-fixed,63.77,64.32,61.69,25.45
+GroupBalanced,64.44,64.81,63.53,25.65
+CalibratedFixed,64.44,64.81,63.53,25.65
+AdaptiveDARC,65.56,65.85,64.14,25.03
+KnownRhoDiagnostic,64.26,64.74,62.34,25.32
+StrictUnanimity,30.90,27.38,22.10,55.60

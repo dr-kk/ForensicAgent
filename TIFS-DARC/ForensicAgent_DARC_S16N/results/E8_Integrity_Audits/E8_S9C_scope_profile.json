@@ -1,0 +1,521 @@
+{
+  "status": "SCOPE_PROFILE_COMPLETE",
+  "scope_statistics": {
+    "total_repeated_scopes": 866,
+    "total_records": 1750,
+    "different_inodes": 866,
+    "different_allocations": 843,
+    "different_sizes": 631,
+    "different_kinds": 520
+  },
+  "duplicate_statistics": {
+    "duplicate_groups": 70,
+    "different_paths": 70,
+    "different_inodes": 70
+  },
+  "samples": {
+    "different_inodes": [
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8bded3b2bac4b7d88a8914331e5c03b321a62481ccbe7b6508b8ea02743ac695",
+            "allocation": "no_deleted_marker",
+            "inode": "32807-128-4",
+            "kind": "r/r",
+            "listing_line": 116,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "1967",
+              "0",
+              "0"
+            ],
+            "size": 1967
+          },
+          {
+            "evidence_id": "D5-EV-f467fde70b1d5e575b61cc4499d904135caa033e9d82af3c8112068785df229d",
+            "allocation": "deleted_marker",
+            "inode": "11349",
+            "kind": "r/-",
+            "listing_line": 107,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+        "records": [
+          {
+            "evidence_id": "D5-EV-699f9fd97a3de02ce8a476b4a518a1d814d6f5b8dbdf9479409d2f73470328be",
+            "allocation": "no_deleted_marker",
+            "inode": "11354-128-4",
+            "kind": "r/r",
+            "listing_line": 109,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-05-14 05:38:44 (UTC)",
+              "96195",
+              "0",
+              "0"
+            ],
+            "size": 96195
+          },
+          {
+            "evidence_id": "D5-EV-8a1d9d913b83d1d5de593dc7f84af3847fbff8da3b6c8a02109ccca25e87e6fc",
+            "allocation": "deleted_marker",
+            "inode": "0",
+            "kind": "r/-",
+            "listing_line": 120,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8f0fe92b34f8a760d5688179f17af6968ce2e3e9d37726481f2f7fa9aab1e770",
+            "allocation": "deleted_marker",
+            "inode": "17805",
+            "kind": "r/-",
+            "listing_line": 130,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          },
+          {
+            "evidence_id": "D5-EV-99dbb2cb9e1293c1b13116fb9e437c80775d42b637ff7a28f9f5b057f9d63c4a",
+            "allocation": "no_deleted_marker",
+            "inode": "32659-128-1",
+            "kind": "r/r",
+            "listing_line": 140,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-11 05:19:38 (UTC)",
+              "426",
+              "0",
+              "0"
+            ],
+            "size": 426
+          }
+        ]
+      }
+    ],
+    "different_allocations": [
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8bded3b2bac4b7d88a8914331e5c03b321a62481ccbe7b6508b8ea02743ac695",
+            "allocation": "no_deleted_marker",
+            "inode": "32807-128-4",
+            "kind": "r/r",
+            "listing_line": 116,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "1967",
+              "0",
+              "0"
+            ],
+            "size": 1967
+          },
+          {
+            "evidence_id": "D5-EV-f467fde70b1d5e575b61cc4499d904135caa033e9d82af3c8112068785df229d",
+            "allocation": "deleted_marker",
+            "inode": "11349",
+            "kind": "r/-",
+            "listing_line": 107,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+        "records": [
+          {
+            "evidence_id": "D5-EV-699f9fd97a3de02ce8a476b4a518a1d814d6f5b8dbdf9479409d2f73470328be",
+            "allocation": "no_deleted_marker",
+            "inode": "11354-128-4",
+            "kind": "r/r",
+            "listing_line": 109,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-05-14 05:38:44 (UTC)",
+              "96195",
+              "0",
+              "0"
+            ],
+            "size": 96195
+          },
+          {
+            "evidence_id": "D5-EV-8a1d9d913b83d1d5de593dc7f84af3847fbff8da3b6c8a02109ccca25e87e6fc",
+            "allocation": "deleted_marker",
+            "inode": "0",
+            "kind": "r/-",
+            "listing_line": 120,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8f0fe92b34f8a760d5688179f17af6968ce2e3e9d37726481f2f7fa9aab1e770",
+            "allocation": "deleted_marker",
+            "inode": "17805",
+            "kind": "r/-",
+            "listing_line": 130,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          },
+          {
+            "evidence_id": "D5-EV-99dbb2cb9e1293c1b13116fb9e437c80775d42b637ff7a28f9f5b057f9d63c4a",
+            "allocation": "no_deleted_marker",
+            "inode": "32659-128-1",
+            "kind": "r/r",
+            "listing_line": 140,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-11 05:19:38 (UTC)",
+              "426",
+              "0",
+              "0"
+            ],
+            "size": 426
+          }
+        ]
+      }
+    ],
+    "different_sizes": [
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8bded3b2bac4b7d88a8914331e5c03b321a62481ccbe7b6508b8ea02743ac695",
+            "allocation": "no_deleted_marker",
+            "inode": "32807-128-4",
+            "kind": "r/r",
+            "listing_line": 116,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "1967",
+              "0",
+              "0"
+            ],
+            "size": 1967
+          },
+          {
+            "evidence_id": "D5-EV-f467fde70b1d5e575b61cc4499d904135caa033e9d82af3c8112068785df229d",
+            "allocation": "deleted_marker",
+            "inode": "11349",
+            "kind": "r/-",
+            "listing_line": 107,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+        "records": [
+          {
+            "evidence_id": "D5-EV-699f9fd97a3de02ce8a476b4a518a1d814d6f5b8dbdf9479409d2f73470328be",
+            "allocation": "no_deleted_marker",
+            "inode": "11354-128-4",
+            "kind": "r/r",
+            "listing_line": 109,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-05-14 05:38:44 (UTC)",
+              "96195",
+              "0",
+              "0"
+            ],
+            "size": 96195
+          },
+          {
+            "evidence_id": "D5-EV-8a1d9d913b83d1d5de593dc7f84af3847fbff8da3b6c8a02109ccca25e87e6fc",
+            "allocation": "deleted_marker",
+            "inode": "0",
+            "kind": "r/-",
+            "listing_line": 120,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8f0fe92b34f8a760d5688179f17af6968ce2e3e9d37726481f2f7fa9aab1e770",
+            "allocation": "deleted_marker",
+            "inode": "17805",
+            "kind": "r/-",
+            "listing_line": 130,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          },
+          {
+            "evidence_id": "D5-EV-99dbb2cb9e1293c1b13116fb9e437c80775d42b637ff7a28f9f5b057f9d63c4a",
+            "allocation": "no_deleted_marker",
+            "inode": "32659-128-1",
+            "kind": "r/r",
+            "listing_line": 140,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-11 05:19:38 (UTC)",
+              "426",
+              "0",
+              "0"
+            ],
+            "size": 426
+          }
+        ]
+      }
+    ],
+    "different_kinds": [
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8bded3b2bac4b7d88a8914331e5c03b321a62481ccbe7b6508b8ea02743ac695",
+            "allocation": "no_deleted_marker",
+            "inode": "32807-128-4",
+            "kind": "r/r",
+            "listing_line": 116,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:47 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "1967",
+              "0",
+              "0"
+            ],
+            "size": 1967
+          },
+          {
+            "evidence_id": "D5-EV-f467fde70b1d5e575b61cc4499d904135caa033e9d82af3c8112068785df229d",
+            "allocation": "deleted_marker",
+            "inode": "11349",
+            "kind": "r/-",
+            "listing_line": 107,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/prefs.js",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+        "records": [
+          {
+            "evidence_id": "D5-EV-699f9fd97a3de02ce8a476b4a518a1d814d6f5b8dbdf9479409d2f73470328be",
+            "allocation": "no_deleted_marker",
+            "inode": "11354-128-4",
+            "kind": "r/r",
+            "listing_line": 109,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-07-21 01:30:38 (UTC)",
+              "2008-05-14 05:38:44 (UTC)",
+              "96195",
+              "0",
+              "0"
+            ],
+            "size": 96195
+          },
+          {
+            "evidence_id": "D5-EV-8a1d9d913b83d1d5de593dc7f84af3847fbff8da3b6c8a02109ccca25e87e6fc",
+            "allocation": "deleted_marker",
+            "inode": "0",
+            "kind": "r/-",
+            "listing_line": 120,
+            "path": "Documents and Settings/Administrator/Application Data/Mozilla/Firefox/Profiles/towjib3x.default/xpti.dat",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          }
+        ]
+      },
+      {
+        "locator": "volume_63/Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+        "records": [
+          {
+            "evidence_id": "D5-EV-8f0fe92b34f8a760d5688179f17af6968ce2e3e9d37726481f2f7fa9aab1e770",
+            "allocation": "deleted_marker",
+            "inode": "17805",
+            "kind": "r/-",
+            "listing_line": 130,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0000-00-00 00:00:00 (UTC)",
+              "0",
+              "0",
+              "0"
+            ],
+            "size": 0
+          },
+          {
+            "evidence_id": "D5-EV-99dbb2cb9e1293c1b13116fb9e437c80775d42b637ff7a28f9f5b057f9d63c4a",
+            "allocation": "no_deleted_marker",
+            "inode": "32659-128-1",
+            "kind": "r/r",
+            "listing_line": 140,
+            "path": "Documents and Settings/Administrator/Cookies/administrator@msn[1].txt",
+            "raw_fields": [
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-19 23:59:34 (UTC)",
+              "2008-07-11 05:19:38 (UTC)",
+              "426",
+              "0",
+              "0"
+            ],
+            "size": 426
+          }
+        ]
+      }
+    ]
+  },
+  "new_llm_calls": 0,
+  "graph_modifications": 0,
+  "semantic_validation": false
+}

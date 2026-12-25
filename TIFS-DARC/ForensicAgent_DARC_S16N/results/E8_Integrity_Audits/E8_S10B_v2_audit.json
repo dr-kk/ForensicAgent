@@ -1,0 +1,89 @@
+{
+  "status": "V2_AUDIT_COMPLETE",
+  "claims": 140,
+  "packet_records": 847,
+  "unique_packet_evidence_ids": 840,
+  "unique_target_paths": 140,
+  "unique_target_records": 140,
+  "category_counts": {
+    "INSUFFICIENT": 35,
+    "SUPPORTED": 35,
+    "SCOPE_CONFLICT": 35,
+    "CONTRADICTED": 35
+  },
+  "packet_sizes": {
+    "4": 25,
+    "7": 26,
+    "5": 33,
+    "8": 32,
+    "6": 24
+  },
+  "other_scope_matching_value_claims": {
+    "INSUFFICIENT": 0,
+    "SUPPORTED": 0,
+    "SCOPE_CONFLICT": 35,
+    "CONTRADICTED": 35
+  },
+  "deterministic_baselines": {
+    "TypedExactScope": {
+      "correct": 140,
+      "accuracy": 1.0,
+      "category_accuracy": {
+        "INSUFFICIENT": 1.0,
+        "SUPPORTED": 1.0,
+        "SCOPE_CONFLICT": 1.0,
+        "CONTRADICTED": 1.0
+      },
+      "confusion": {
+        "0->0": 70,
+        "1->1": 35,
+        "-1->-1": 35
+      }
+    },
+    "TypedPathOnly": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "category_accuracy": {
+        "INSUFFICIENT": 0.0,
+        "SUPPORTED": 0.0,
+        "SCOPE_CONFLICT": 0.0,
+        "CONTRADICTED": 0.0
+      },
+      "confusion": {
+        "0->-1": 35,
+        "1->0": 35,
+        "0->1": 35,
+        "-1->0": 35
+      }
+    },
+    "TypedScopeBlind": {
+      "correct": 35,
+      "accuracy": 0.25,
+      "category_accuracy": {
+        "INSUFFICIENT": 0.0,
+        "SUPPORTED": 0.0,
+        "SCOPE_CONFLICT": 1.0,
+        "CONTRADICTED": 0.0
+      },
+      "confusion": {
+        "0->-1": 35,
+        "1->0": 35,
+        "0->0": 35,
+        "-1->0": 35
+      }
+    }
+  },
+  "graph_sha256": "a41e9a091ae85243d311db97b1470918dceab960ca5e589195ff8af6790b04f8",
+  "public_claims_sha256": "58a674773935d61cdd15de849970bfb8b6845407a5d1898d703d425d24bf98db",
+  "private_references_sha256": "957de325554e794559baca1a40a5088fb78ca568f061a951d3ede88a9f342718",
+  "audit_script_sha256": "39cacaf06724b4f2e1970731c4de8a27518d59c820e0a0fed9f320720a79dbb9",
+  "new_llm_calls": 0,
+  "graph_modifications": 0,
+  "independent_human_validation": false,
+  "limitations": [
+    "Graph-derived reference labels",
+    "Exact typed comparison on templated claims",
+    "Not a semantic forensic reasoning evaluation",
+    "Incidental matching values may overlap abstention categories"
+  ]
+}

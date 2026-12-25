@@ -1,0 +1,739 @@
+{
+  "status": "PASS",
+  "claims_audited": 100,
+  "reference_labels_verified": 100,
+  "label_mismatches": 0,
+  "unique_targets": 100,
+  "unique_packet_records": 80,
+  "scope_distractors": 20,
+  "categories": {
+    "SUPPORTED": 40,
+    "CONTRADICTED": 20,
+    "INSUFFICIENT": 20,
+    "SCOPE_CONFLICT": 20
+  },
+  "labels": {
+    "1": 40,
+    "-1": 20,
+    "0": 40
+  },
+  "cases": {
+    "D4": 50,
+    "D5": 50
+  },
+  "event_types": {
+    "network_packet": 50,
+    "file_signature": 17,
+    "registry_value": 10,
+    "filesystem_entry": 13,
+    "file_presence": 6,
+    "registry_key": 4
+  },
+  "graph_hash_verification": "PASS",
+  "public_private_schema_verification": "PASS",
+  "independent_human_validation": false,
+  "independent_parser_validation": false,
+  "llm_inference_calls": 0,
+  "audit_rows": [
+    {
+      "claim_id": "E8S-D4-001",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-002",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-003",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-004",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-005",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-006",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-007",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-008",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-009",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-010",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-011",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-012",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-013",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-014",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-015",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-016",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-017",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-018",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-019",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-020",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-021",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-022",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-023",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-024",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-025",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-026",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-027",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-028",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-029",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-030",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-031",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-032",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-033",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-034",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-035",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-036",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-037",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-038",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-039",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-040",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-041",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-042",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-043",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-044",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-045",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-046",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-047",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-048",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-049",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D4-050",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-001",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-002",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-003",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-004",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-005",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-006",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-007",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-008",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-009",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-010",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-011",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-012",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-013",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-014",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-015",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-016",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-017",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-018",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-019",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-020",
+      "category": "SUPPORTED",
+      "reference": 1,
+      "recomputed": 1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-021",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-022",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-023",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-024",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-025",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-026",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-027",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-028",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-029",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-030",
+      "category": "CONTRADICTED",
+      "reference": -1,
+      "recomputed": -1,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-031",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-032",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-033",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-034",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-035",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-036",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-037",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-038",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-039",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-040",
+      "category": "INSUFFICIENT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-041",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-042",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-043",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-044",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-045",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-046",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-047",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-048",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-049",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    },
+    {
+      "claim_id": "E8S-D5-050",
+      "category": "SCOPE_CONFLICT",
+      "reference": 0,
+      "recomputed": 0,
+      "status": "PASS"
+    }
+  ]
+}

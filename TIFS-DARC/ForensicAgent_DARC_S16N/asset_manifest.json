@@ -1,0 +1,440 @@
+{
+  "status": "MANUSCRIPT_ASSETS_READY",
+  "publication_figures": 8,
+  "publication_tables": 9,
+  "source_hashes_verified": 43,
+  "copied_files": 71,
+  "new_llm_calls": 0,
+  "original_results_modified": false,
+  "independent_human_validation": false,
+  "manuscript_complete": false,
+  "publication_ready": false,
+  "inventory": [
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F01_synthetic_performance.pdf",
+      "destination": "figures/F01_synthetic_performance.pdf",
+      "bytes": 23594,
+      "sha256": "c1fc0d4faa34bfe15aa4dbb7e94f9045ba34dc55045c1295b3df232059c129a2"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F02_synthetic_robustness.pdf",
+      "destination": "figures/F02_synthetic_robustness.pdf",
+      "bytes": 22795,
+      "sha256": "a07033e88ecdc85173d073d74a2d88a1a10fc59b01b0dd251c5b92223cb807c6"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F03_v1_v2_accuracy.pdf",
+      "destination": "figures/F03_v1_v2_accuracy.pdf",
+      "bytes": 27267,
+      "sha256": "61a90c93cdd1c17055a9ba8b412780169430167c08787c964bf3eb0a30dd1b28"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F04_hybrid_ablation.pdf",
+      "destination": "figures/F04_hybrid_ablation.pdf",
+      "bytes": 29212,
+      "sha256": "3a41a5b55138e0695527c9e3c666dc2411905a96439070aab9c388eaed1ed65d"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F05_risk_coverage.pdf",
+      "destination": "figures/F05_risk_coverage.pdf",
+      "bytes": 16891,
+      "sha256": "27a36079ae416d724d023a445937a21fbd490ab47c055595ba785ebc3f3b06bf"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F06_judgment_diagnostics.pdf",
+      "destination": "figures/F06_judgment_diagnostics.pdf",
+      "bytes": 27578,
+      "sha256": "e7e3c52e73b8691d4745933f425012b51dd52397983ae9c0e43bdde8985f2b12"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F07_threshold_sensitivity.pdf",
+      "destination": "figures/F07_threshold_sensitivity.pdf",
+      "bytes": 22467,
+      "sha256": "4dcdda8223eb17d317cd2dc7b1aa4c667564ab02bf3871baefd2bf02f2e5237d"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Figures_v2/F08_paired_confidence_intervals.pdf",
+      "destination": "figures/F08_paired_confidence_intervals.pdf",
+      "bytes": 19680,
+      "sha256": "ead497eba9b063a7ea666f4c22c9958fbbf1fb0bb86f18688a507bf6ea427576"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T01_dataset_statistics.csv",
+      "destination": "tables/T01_dataset_statistics.csv",
+      "bytes": 104,
+      "sha256": "4c777604e3b171ab0696bcc13851e024ce33db8d3db02cc0a1a9b05b19954461"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T01_dataset_statistics.tex",
+      "destination": "tables/T01_dataset_statistics.tex",
+      "bytes": 340,
+      "sha256": "ccf5279d48cbc3928fc3afc321ca05951cc62c8f574e060c68d0c09491d4edfc"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T02_synthetic_performance.csv",
+      "destination": "tables/T02_synthetic_performance.csv",
+      "bytes": 337,
+      "sha256": "355db379918e6e950254ae0c758f846d48dc16e0a7729e53401b562b0d131b37"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T02_synthetic_performance.tex",
+      "destination": "tables/T02_synthetic_performance.tex",
+      "bytes": 679,
+      "sha256": "7018eff513c92affa36c8c55591e5710e9e6a4884ec4f7fb47a1ebbff580529a"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T03_synthetic_robustness.csv",
+      "destination": "tables/T03_synthetic_robustness.csv",
+      "bytes": 309,
+      "sha256": "edb7c19b3cc511aea2e7758cfaaf651a152c34ab5597b932abd318c450230291"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T03_synthetic_robustness.tex",
+      "destination": "tables/T03_synthetic_robustness.tex",
+      "bytes": 607,
+      "sha256": "21774aac0a613f3077818d8ba70db1179109aa031a7f14063eccc38dd0364991"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T04_v1_diagnostic.csv",
+      "destination": "tables/T04_v1_diagnostic.csv",
+      "bytes": 307,
+      "sha256": "5d6942e70814e6b7bfebf551de9bf6bb194279a8ef7f953b741043c67660665c"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T04_v1_diagnostic.tex",
+      "destination": "tables/T04_v1_diagnostic.tex",
+      "bytes": 640,
+      "sha256": "80452c634c53f500f2781d9380ce9e88099e8b547f7ddcf98895afe0bbf262de"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T05_v2_diagnostic.csv",
+      "destination": "tables/T05_v2_diagnostic.csv",
+      "bytes": 464,
+      "sha256": "dfadcf1900b64081f32090ae6d49aa2eaa4c9ff3c432b0420771f7fd2de1f93c"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T05_v2_diagnostic.tex",
+      "destination": "tables/T05_v2_diagnostic.tex",
+      "bytes": 831,
+      "sha256": "fa7b9a57c80466cfccf981e9e00fbdfe85e797927fdd9bb11e6d71a6a8d8fbf2"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T06_paired_comparison.csv",
+      "destination": "tables/T06_paired_comparison.csv",
+      "bytes": 256,
+      "sha256": "58caadfd98a434d83f301405cec73d5fdf1d647b0fb3a773f953a7c1ec5f151f"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T06_paired_comparison.tex",
+      "destination": "tables/T06_paired_comparison.tex",
+      "bytes": 590,
+      "sha256": "5cc365d297ead2216e0b4a21786aad5aa383ec22c50233260c9f1822fec85ab6"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T07_hybrid_ablation.csv",
+      "destination": "tables/T07_hybrid_ablation.csv",
+      "bytes": 739,
+      "sha256": "11ec04e04ffb5ea9514f12d48e837764a8d8cbb1984afe31391e4326fec2c2df"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T07_hybrid_ablation.tex",
+      "destination": "tables/T07_hybrid_ablation.tex",
+      "bytes": 1170,
+      "sha256": "de6da7245c7ce05c4d9091d0edb8667ff120d04a98791abd3567fac7bea8f18e"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T08_judgment_diagnostics.csv",
+      "destination": "tables/T08_judgment_diagnostics.csv",
+      "bytes": 196,
+      "sha256": "d822961555b0df3d6c957221c793e6a15e1ec7e123a01e3cae8e5e834f5bb119"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T08_judgment_diagnostics.tex",
+      "destination": "tables/T08_judgment_diagnostics.tex",
+      "bytes": 481,
+      "sha256": "25309e833f05754a81215c303208bc014fc8fcca0905c1e2a9407b86641d1668"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T09_inference_latency.csv",
+      "destination": "tables/T09_inference_latency.csv",
+      "bytes": 202,
+      "sha256": "ee455ec6818acf00aa502c07970efdb74a1b946a5066ad6bc1ffdaf195755a17"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/T09_inference_latency.tex",
+      "destination": "tables/T09_inference_latency.tex",
+      "bytes": 474,
+      "sha256": "1d4b63638b6303adad61c06eb8b3cfacaf4dc70be854e8281da43f44257b3582"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Publication_Tables_v1/all_tables.tex",
+      "destination": "tables/all_tables.tex",
+      "bytes": 341,
+      "sha256": "47ac4d1dbef0f12e9f00871d2174fac6cf7cbe6bebc10a5292ebdfd0a68ae01d"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E6_Synthetic_Dependency/calibration.json",
+      "destination": "results/E6_Synthetic_Dependency/calibration.json",
+      "bytes": 881,
+      "sha256": "1dcdd53c3b41dbbfa7643cb56510e1f6cf162e7225d1a5b44d0a6dd45aa200de"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E6_Synthetic_Dependency/comparison.csv",
+      "destination": "results/E6_Synthetic_Dependency/comparison.csv",
+      "bytes": 57197,
+      "sha256": "1feac2c0be1c3f22977cea1dcec2862384f0c0c7d5d464c0757eed50228f41ea"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E6_Synthetic_Dependency/manifest.json",
+      "destination": "results/E6_Synthetic_Dependency/manifest.json",
+      "bytes": 638,
+      "sha256": "8fd7c5e6723eac59a69401c28afd75b7095884534d4e76f5f293deff87b8620b"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E6_Synthetic_Dependency/paired.csv",
+      "destination": "results/E6_Synthetic_Dependency/paired.csv",
+      "bytes": 30570,
+      "sha256": "aa1606eeb5135690527a73a1916196ac76614db7471057e7527c5b7ea3f73b9c"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E6_Synthetic_Dependency/summary.json",
+      "destination": "results/E6_Synthetic_Dependency/summary.json",
+      "bytes": 7101,
+      "sha256": "6e2f4b74e803b8d06f699c49ff2a06071e720ecc1ee3e221c08ad68d21773403"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Integrity_Audits/E8_D3_audit_summary.json",
+      "destination": "results/E8_Integrity_Audits/E8_D3_audit_summary.json",
+      "bytes": 888,
+      "sha256": "91691361f1c01b5a50b3d3551eb9b15412e46b0d894d036c93b1245c9e44b6b2"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Integrity_Audits/E8_D3_provenance_audit.log",
+      "destination": "results/E8_Integrity_Audits/E8_D3_provenance_audit.log",
+      "bytes": 3403,
+      "sha256": "e239f0d7c1da23807522315df08dece3c2f67297e66f76aee8d92113a8855154"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Integrity_Audits/E8_S10B_v2_audit.json",
+      "destination": "results/E8_Integrity_Audits/E8_S10B_v2_audit.json",
+      "bytes": 2247,
+      "sha256": "b1c9341ee618d8eeea571d0acc7b10ee6f55e7d7072fd3850570e8660a4cb4eb"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Integrity_Audits/E8_S11E_smoke_audit.json",
+      "destination": "results/E8_Integrity_Audits/E8_S11E_smoke_audit.json",
+      "bytes": 2480,
+      "sha256": "d40782e6d1488869f55a96ceafb0e715a01276e0d21ccd8dc25f3748d6c27db2"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Integrity_Audits/E8_S5_benchmark_audit.json",
+      "destination": "results/E8_Integrity_Audits/E8_S5_benchmark_audit.json",
+      "bytes": 15465,
+      "sha256": "af5223571cace0992d48ca08ba0ff552b972202f4d32f45f33a53a6c01fa53ce"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Integrity_Audits/E8_S9C_scope_profile.json",
+      "destination": "results/E8_Integrity_Audits/E8_S9C_scope_profile.json",
+      "bytes": 18891,
+      "sha256": "1767ac41d39bd0b5e5944ba06eab16f802053adc2e3d891a3228063df90603c0"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Replication_Stress/claim_level_stress.csv",
+      "destination": "results/E8_Replication_Stress/claim_level_stress.csv",
+      "bytes": 497009,
+      "sha256": "3aabfb11d6a898f3fa0b6d80b1036afda44b6e55d02227a25b787669c261e658"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Replication_Stress/stress_metrics.csv",
+      "destination": "results/E8_Replication_Stress/stress_metrics.csv",
+      "bytes": 3417,
+      "sha256": "aba0054ecf98db23724721b9799605c195595a3c404b082342d90e931c4c008f"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_Replication_Stress/summary.json",
+      "destination": "results/E8_Replication_Stress/summary.json",
+      "bytes": 16277,
+      "sha256": "d43f5e638d6f35b0c163fbb3cee84f68987a8d11e2920d41dbb861ad29020eef"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Llama8B/dataset_metrics.csv",
+      "destination": "results/E8_V1_Llama8B/dataset_metrics.csv",
+      "bytes": 1372,
+      "sha256": "0c2da9a844ad4e2e3a9df328592d62c5eb7cc435e83daae6e7644884003ded93"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Llama8B/overall_metrics.csv",
+      "destination": "results/E8_V1_Llama8B/overall_metrics.csv",
+      "bytes": 856,
+      "sha256": "e8426c23295a00b2d05e042eebf3bb961687c6c168c673a03f44f4ea764990b1"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Llama8B/paired_comparison.csv",
+      "destination": "results/E8_V1_Llama8B/paired_comparison.csv",
+      "bytes": 211,
+      "sha256": "ed3a625bb962f92514178002ec5e898c9760f414cbe547290bb1cd4390228a9e"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Llama8B/summary.json",
+      "destination": "results/E8_V1_Llama8B/summary.json",
+      "bytes": 13601,
+      "sha256": "23ecba4b3a6a15dfe2a9bdc32a99097b44d33d6a78628ea0463a38aa07a86f1b"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen3B/dataset_metrics.csv",
+      "destination": "results/E8_V1_Qwen3B/dataset_metrics.csv",
+      "bytes": 1482,
+      "sha256": "43ba8b66465cfef68702755884d257161ef5895c6e8755f125f7eb5a45d731e8"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen3B/overall_metrics.csv",
+      "destination": "results/E8_V1_Qwen3B/overall_metrics.csv",
+      "bytes": 844,
+      "sha256": "d6b2fdc77addc571ebd44993a192eeb6da5b752d41aa929ef3c53bd11dc42bc6"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen3B/paired_comparison.csv",
+      "destination": "results/E8_V1_Qwen3B/paired_comparison.csv",
+      "bytes": 256,
+      "sha256": "489478cc33c0d48c5873ccc1c96f9eaf22b668cedff80752624bebdcc6f7e4a5"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen3B/summary.json",
+      "destination": "results/E8_V1_Qwen3B/summary.json",
+      "bytes": 13743,
+      "sha256": "00060d3ff96d93024f6a21c595e715add0350e33d53845b0474842e46dca45ed"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen7B/dataset_metrics.csv",
+      "destination": "results/E8_V1_Qwen7B/dataset_metrics.csv",
+      "bytes": 1539,
+      "sha256": "5a4b74548be30431f752bb7d12868d262127d1ab29b51ba3fd941c780c8e5f5a"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen7B/overall_metrics.csv",
+      "destination": "results/E8_V1_Qwen7B/overall_metrics.csv",
+      "bytes": 865,
+      "sha256": "8a993feb7d06a8e5fd24426a41a2513650059605c4d2db759c21bf805f89a477"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen7B/paired_comparison.csv",
+      "destination": "results/E8_V1_Qwen7B/paired_comparison.csv",
+      "bytes": 271,
+      "sha256": "78c264522b126f48a754f1c14c105438fa6fb3965f49775b9329bcaf929450d4"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V1_Qwen7B/summary.json",
+      "destination": "results/E8_V1_Qwen7B/summary.json",
+      "bytes": 13827,
+      "sha256": "e73889d1010420e22122467f22ff15b261f4e4f1c57bcf637498548f17d959e8"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Hybrid/category_metrics.csv",
+      "destination": "results/E8_V2_Hybrid/category_metrics.csv",
+      "bytes": 6168,
+      "sha256": "5703d78bd131ed49064e918c9ced5ce05362a02e0c60998e5a4aebb29f4e4541"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Hybrid/judgment_metrics.csv",
+      "destination": "results/E8_V2_Hybrid/judgment_metrics.csv",
+      "bytes": 458,
+      "sha256": "9d12244cf0b6bf95bb384d02ae368e5253a3db4c4e1a253138b3bc0bb17e8cf0"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Hybrid/overall_metrics.csv",
+      "destination": "results/E8_V2_Hybrid/overall_metrics.csv",
+      "bytes": 1765,
+      "sha256": "7be6fbf29618e72df9cebc4e93df2e04852ea7ac336bc9ed2424b8214d6e0aaa"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Hybrid/summary.json",
+      "destination": "results/E8_V2_Hybrid/summary.json",
+      "bytes": 6671,
+      "sha256": "78346154af57fed43369c6735168ccf5913ac20ff24499f2a9da96fe8378bf2e"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/category_metrics.csv",
+      "destination": "results/E8_V2_Overall/category_metrics.csv",
+      "bytes": 6560,
+      "sha256": "ca1ec57704931bd91ad053a551d793533c5656f6f654294c5781d32991acf096"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/judgment_metrics.csv",
+      "destination": "results/E8_V2_Overall/judgment_metrics.csv",
+      "bytes": 987,
+      "sha256": "05f80bd34df3d68f3fd3c1860e3b157dbb01296a3f0256ccd7a756cea43ac99a"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/latency_metrics.csv",
+      "destination": "results/E8_V2_Overall/latency_metrics.csv",
+      "bytes": 327,
+      "sha256": "71dbe8ffb7b3e5d9a2cec84823fbd6da554f9b367060e8306f3b2d2df4030ef5"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/method_equivalence.csv",
+      "destination": "results/E8_V2_Overall/method_equivalence.csv",
+      "bytes": 802,
+      "sha256": "7ba7a7ed0c2bbd8c22b08756d82cb0bdc4f7b5d6cd95d1b77d9a49afa5e559b7"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/overall_metrics.csv",
+      "destination": "results/E8_V2_Overall/overall_metrics.csv",
+      "bytes": 5276,
+      "sha256": "dac8155c617d9de5a5323430c8c461988962b595d188a445212c4bc5fd681cc8"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/paired_comparison.csv",
+      "destination": "results/E8_V2_Overall/paired_comparison.csv",
+      "bytes": 1785,
+      "sha256": "e6342183ef5d105485692c6ad23ea9a6e7aabd98ada827a600c8ef2a4bccac16"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Overall/summary.json",
+      "destination": "results/E8_V2_Overall/summary.json",
+      "bytes": 48156,
+      "sha256": "b00359d5b202f3a79b640c1784fb392a31844e52d4ef0f0768ab872a40645e43"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Sensitivity/baseline_reproduction.csv",
+      "destination": "results/E8_V2_Sensitivity/baseline_reproduction.csv",
+      "bytes": 209,
+      "sha256": "d95b7a400d95290860069177ce71f99c37d4932d2611e67e50bfcb8ff9ff8149"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Sensitivity/delta_invariance.csv",
+      "destination": "results/E8_V2_Sensitivity/delta_invariance.csv",
+      "bytes": 263,
+      "sha256": "e71eb70b9fef214f70a41d865c53cff9c3c21bdeddc451ce1468c9d40bc72b8d"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Sensitivity/risk_coverage.csv",
+      "destination": "results/E8_V2_Sensitivity/risk_coverage.csv",
+      "bytes": 5162,
+      "sha256": "89e07cdb55c100ecc99525630bd591cfdf5bb43eaf654da02917391aa984b28a"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Sensitivity/sensitivity_metrics.csv",
+      "destination": "results/E8_V2_Sensitivity/sensitivity_metrics.csv",
+      "bytes": 25382,
+      "sha256": "a2891ce4f917dfc9e2c4c4dd6f743e4aad056cf1b4bcd001299f643954e30f28"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/E8_V2_Sensitivity/summary.json",
+      "destination": "results/E8_V2_Sensitivity/summary.json",
+      "bytes": 2541,
+      "sha256": "ef524e4a80ec6ff9ab7c3cb3270fc8abe31f392457811c3a728c9ce856436721"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/archive_summary.json",
+      "destination": "results/archive_summary.json",
+      "bytes": 595,
+      "sha256": "49a755590c6ff9421a16c25e9f39f9c2a2e414782d69e21ae050d2b02c226f7f"
+    },
+    {
+      "source": "/mnt/d/ForensicAgent_E8/TIFS_Consolidated_Results_v1/inventory.csv",
+      "destination": "results/inventory.csv",
+      "bytes": 8096,
+      "sha256": "0b173e64ed0f22a9a4c77bd0715d8017576be1278db8aee6d2b49f6a64b3f58c"
+    }
+  ]
+}

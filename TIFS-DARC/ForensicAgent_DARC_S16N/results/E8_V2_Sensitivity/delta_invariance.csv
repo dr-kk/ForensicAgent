@@ -1,0 +1,7 @@
+model,scope_mode,max_margin_difference,delta_invariant
+qwen2.5_7b,UNGATED,5.551115123125783e-17,True
+qwen2.5_7b,GATED,0.0,True
+qwen2.5_3b,UNGATED,0.0,True
+qwen2.5_3b,GATED,0.0,True
+llama3.1_8b,UNGATED,1.1102230246251565e-16,True
+llama3.1_8b,GATED,0.0,True

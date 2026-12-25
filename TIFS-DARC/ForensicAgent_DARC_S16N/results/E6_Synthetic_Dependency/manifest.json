@@ -1,0 +1,18 @@
+{
+  "script": "e349e569c0f6348837430f09771de6050eac84d577cf7faee95c0faf56749279",
+  "cal_seed": 2026122401,
+  "test_seed": 2026122402,
+  "cal_trials_per_cell": 600,
+  "test_trials_per_cell": 1500,
+  "threshold": 0.5,
+  "candidate_discounts": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "bins": "within-group sign agreement minus all-pair agreement; <=.05, <=.20, >.20; separate no-pair bin",
+  "selection": "clean calibration accuracy, larger d tie-break; bins with fewer than 100 trials use calibrated global d",
+  "simulator": "same E4 Dirichlet-multinomial family, new seeds; not held-out forensic case"
+}

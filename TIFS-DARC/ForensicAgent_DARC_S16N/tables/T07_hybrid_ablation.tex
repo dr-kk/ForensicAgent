@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\caption{Retrospective deterministic--LLM component ablation. Metrics in percent.}
+\label{tab:t07_hybrid_ablation}
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Method & Acc. & F1 & Cov. & Risk \\
+\midrule
+Qwen2.5-7B & RawVote & 26.43 & 17.28 & 84.29 & 72.03 \\
+Qwen2.5-7B & DARC-gated & 79.29 & 77.55 & 47.86 & 22.39 \\
+Qwen2.5-7B & Hybrid-A & 94.29 & 92.28 & 50.00 & 11.43 \\
+Qwen2.5-7B & Hybrid-B & 74.29 & 73.36 & 47.14 & 24.24 \\
+Qwen2.5-7B & TypedExactScope & 100.00 & 100.00 & 50.00 & 0.00 \\
+Qwen2.5-3B & RawVote & 32.14 & 23.58 & 92.86 & 72.31 \\
+Qwen2.5-3B & DARC-gated & 47.86 & 31.40 & 32.86 & 78.26 \\
+Qwen2.5-3B & Hybrid-A & 75.71 & 57.59 & 47.86 & 46.27 \\
+Qwen2.5-3B & Hybrid-B & 57.14 & 50.69 & 26.43 & 37.84 \\
+Qwen2.5-3B & TypedExactScope & 100.00 & 100.00 & 50.00 & 0.00 \\
+Llama3.1-8B & RawVote & 31.43 & 22.36 & 88.57 & 73.39 \\
+Llama3.1-8B & DARC-gated & 55.00 & 42.46 & 69.29 & 63.92 \\
+Llama3.1-8B & Hybrid-A & 75.71 & 57.59 & 47.86 & 46.27 \\
+Llama3.1-8B & Hybrid-B & 61.43 & 57.90 & 50.71 & 40.85 \\
+Llama3.1-8B & TypedExactScope & 100.00 & 100.00 & 50.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table*}

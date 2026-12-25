@@ -1,0 +1,6 @@
+baseline,gated_only_correct,baseline_only_correct,accuracy_delta,mcnemar_exact_p
+RawVote,11,3,0.08,0.057373046875
+StrictUnanimity,11,3,0.08,0.057373046875
+Canonical,11,3,0.08,0.057373046875
+GroupBalanced,11,3,0.08,0.057373046875
+DARC-fixed,11,3,0.08,0.057373046875

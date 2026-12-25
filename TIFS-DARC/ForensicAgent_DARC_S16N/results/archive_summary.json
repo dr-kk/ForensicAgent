@@ -1,0 +1,19 @@
+{
+  "status": "CONSOLIDATED_ARCHIVE_COMPLETE",
+  "experiment_directories": 9,
+  "archived_files": 42,
+  "total_bytes": 817843,
+  "all_copy_hashes_verified": true,
+  "new_llm_calls": 0,
+  "original_results_modified": false,
+  "independent_human_validation": false,
+  "publication_ready": false,
+  "limitations": [
+    "Synthetic E6 dependency evaluation",
+    "Graph-derived E8 diagnostic references",
+    "Single dependency group per V2 claim",
+    "Retrospective hybrid ablation",
+    "Independent analyst validation pending",
+    "Archive contains summary outputs, not full raw evidence"
+  ]
+}

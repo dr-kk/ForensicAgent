@@ -1,0 +1,15 @@
+\begin{thebibliography}{13}
+\bibitem{nist2006forensics} K. Kent, S. Chevalier, T. Grance, and H. Dang, ``Guide to integrating forensic techniques into incident response,'' NIST SP 800-86, 2006.
+\bibitem{thorne2018fever} J. Thorne et al., ``FEVER: A large-scale dataset for fact extraction and verification,'' in Proc. NAACL-HLT, 2018.
+\bibitem{min2023factscore} S. Min et al., ``FActScore: Fine-grained atomic evaluation of factual precision in long form text generation,'' in Proc. EMNLP, 2023.
+\bibitem{gao2023alce} T. Gao et al., ``Enabling large language models to generate text with citations,'' in Proc. EMNLP, 2023.
+\bibitem{dong2009dependence} X. L. Dong, L. Berti-\'{E}quille, and D. Srivastava, ``Integrating conflicting data: The role of source dependence,'' PVLDB, vol. 2, pp. 550--561, 2009.
+\bibitem{geifman2017selective} Y. Geifman and R. El-Yaniv, ``Selective classification for deep neural networks,'' in Proc. NeurIPS, 2017.
+\bibitem{sharma2025forensicllm} Sharma, Ghawaly, McCleary, Webb, Baggili, ``ForensicLLM: A local large language model for digital forensics,'' Forensic Sci. Int. Digit. Investig., vol. 52, Art. no. 301872, 2025, doi: 10.1016/j.fsidi.2025.301872.
+\bibitem{wickramasekara2025llm} Wickramasekara, Breitinger, Scanlon, ``Exploring the potential of large language models for improving digital forensic investigation efficiency,'' Forensic Sci. Int. Digit. Investig., vol. 52, Art. no. 301859, 2025, doi: 10.1016/j.fsidi.2024.301859.
+\bibitem{chernyshev2026llm} Chernyshev, Baig, Syed, Doss, Shore, ``Large language models in digital forensics: capabilities, challenges and future directions,'' Forensic Sci. Int. Digit. Investig., vol. 56, Art. no. 302043, 2026, doi: 10.1016/j.fsidi.2025.302043.
+\bibitem{nist_rhinohunt} NIST CFReDS, ``Rhino Hunt forensic dataset.''
+\bibitem{digitalcorpora_m57jean} Digital Corpora, ``M57 Jean disk images.''
+\bibitem{yang2024qwen25} A. Yang et al., ``Qwen2.5 technical report,'' arXiv:2412.15115, 2024.
+\bibitem{grattafiori2024llama3} A. Grattafiori et al., ``The Llama 3 herd of models,'' arXiv:2407.21783, 2024.
+\end{thebibliography}

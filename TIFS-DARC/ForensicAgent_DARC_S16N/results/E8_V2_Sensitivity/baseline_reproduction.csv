@@ -1,0 +1,7 @@
+model,scope_mode,max_margin_error,prediction_mismatches
+qwen2.5_7b,UNGATED,0.0,0
+qwen2.5_7b,GATED,0.0,0
+qwen2.5_3b,UNGATED,0.0,0
+qwen2.5_3b,GATED,0.0,0
+llama3.1_8b,UNGATED,0.0,0
+llama3.1_8b,GATED,0.0,0

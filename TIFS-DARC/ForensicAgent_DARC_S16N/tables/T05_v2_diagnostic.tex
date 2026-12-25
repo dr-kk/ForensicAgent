@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{V2 scope-aware diagnostic performance on 140 claims per model. Metrics in percent.}
+\label{tab:t05_v2_diagnostic}
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Method & Acc. & F1 & Cov. & Risk \\
+\midrule
+qwen2.5:7b & RawVote & 26.43 & 17.28 & 84.29 & 72.03 \\
+qwen2.5:7b & StrictUnanimity & 19.29 & 14.73 & 62.14 & 74.71 \\
+qwen2.5:7b & DARC-gated & 79.29 & 77.55 & 47.86 & 22.39 \\
+qwen2.5:3b & RawVote & 32.14 & 23.58 & 92.86 & 72.31 \\
+qwen2.5:3b & StrictUnanimity & 32.14 & 23.58 & 92.86 & 72.31 \\
+qwen2.5:3b & DARC-gated & 47.86 & 31.40 & 32.86 & 78.26 \\
+llama3.1:8b & RawVote & 31.43 & 22.36 & 88.57 & 73.39 \\
+llama3.1:8b & StrictUnanimity & 38.57 & 29.20 & 58.57 & 73.17 \\
+llama3.1:8b & DARC-gated & 55.00 & 42.46 & 69.29 & 63.92 \\
+\bottomrule
+\end{tabular}
+\end{table*}

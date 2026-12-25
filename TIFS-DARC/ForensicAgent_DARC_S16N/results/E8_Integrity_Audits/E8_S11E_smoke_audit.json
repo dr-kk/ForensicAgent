@@ -1,0 +1,100 @@
+{
+  "status": "SMOKE_AUDIT_COMPLETE",
+  "models": {
+    "qwen2.5:7b": {
+      "claims": 8,
+      "judgments": 47,
+      "schema_valid": 47,
+      "schema_compliance": 1.0,
+      "scope_accuracy": 0.1276595744680851,
+      "stance_accuracy": 0.574468085106383,
+      "scope_confusion": {
+        "OTHER->UNKNOWN": 40,
+        "SAME->SAME": 6,
+        "OTHER->SAME": 1
+      },
+      "stance_confusion": {
+        "C->I": 16,
+        "C->C": 24,
+        "S->C": 4,
+        "S->S": 3
+      },
+      "claim_accuracy": {
+        "RawVote": 0.625,
+        "StrictUnanimity": 0.625,
+        "Canonical": 0.625,
+        "GroupBalanced": 0.625,
+        "DARC-fixed": 0.625,
+        "ScopeGatedCanonical": 1.0,
+        "ScopeGatedGroupBalanced": 1.0,
+        "DARC-gated": 1.0
+      }
+    },
+    "qwen2.5:3b": {
+      "claims": 8,
+      "judgments": 47,
+      "schema_valid": 47,
+      "schema_compliance": 1.0,
+      "scope_accuracy": 0.7872340425531915,
+      "stance_accuracy": 0.10638297872340426,
+      "scope_confusion": {
+        "OTHER->OTHER": 32,
+        "SAME->SAME": 5,
+        "OTHER->UNKNOWN": 7,
+        "SAME->OTHER": 1,
+        "OTHER->SAME": 2
+      },
+      "stance_confusion": {
+        "C->I": 29,
+        "C->S": 11,
+        "S->I": 2,
+        "S->S": 5
+      },
+      "claim_accuracy": {
+        "RawVote": 0.375,
+        "StrictUnanimity": 0.375,
+        "Canonical": 0.375,
+        "GroupBalanced": 0.375,
+        "DARC-fixed": 0.375,
+        "ScopeGatedCanonical": 0.5,
+        "ScopeGatedGroupBalanced": 0.5,
+        "DARC-gated": 0.5
+      }
+    },
+    "llama3.1:8b": {
+      "claims": 8,
+      "judgments": 47,
+      "schema_valid": 47,
+      "schema_compliance": 1.0,
+      "scope_accuracy": 0.1276595744680851,
+      "stance_accuracy": 0.23404255319148937,
+      "scope_confusion": {
+        "OTHER->UNKNOWN": 35,
+        "SAME->UNKNOWN": 1,
+        "OTHER->SAME": 5,
+        "SAME->SAME": 5,
+        "OTHER->OTHER": 1
+      },
+      "stance_confusion": {
+        "C->S": 24,
+        "C->I": 11,
+        "S->S": 6,
+        "S->C": 1,
+        "C->C": 5
+      },
+      "claim_accuracy": {
+        "RawVote": 0.125,
+        "StrictUnanimity": 0.125,
+        "Canonical": 0.125,
+        "GroupBalanced": 0.125,
+        "DARC-fixed": 0.125,
+        "ScopeGatedCanonical": 0.25,
+        "ScopeGatedGroupBalanced": 0.25,
+        "DARC-gated": 0.25
+      }
+    }
+  },
+  "new_llm_calls": 0,
+  "private_references_read": false,
+  "independent_human_validation": false
+}

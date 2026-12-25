@@ -1,0 +1,33 @@
+{
+  "D4": {
+    "orphan_evidence": 0,
+    "duplicate_index_ids": 0,
+    "invalid_evidence_json": 0,
+    "invalid_provenance_json": 0,
+    "empty_locators": 0,
+    "missing_or_mismatched_index_rows": 0,
+    "unexpected_index_rows": 0,
+    "artifact_hashes_checked": 10,
+    "artifact_hashes_matched": 10,
+    "missing_retained_files": 0,
+    "artifact_hash_mismatches": 0,
+    "empty_retained_paths": 0,
+    "status": "PASS"
+  },
+  "D5": {
+    "orphan_evidence": 0,
+    "duplicate_index_ids": 0,
+    "invalid_evidence_json": 0,
+    "invalid_provenance_json": 0,
+    "empty_locators": 0,
+    "missing_or_mismatched_index_rows": 0,
+    "unexpected_index_rows": 0,
+    "artifact_hashes_checked": 1602,
+    "artifact_hashes_matched": 1602,
+    "missing_retained_files": 0,
+    "artifact_hash_mismatches": 0,
+    "empty_retained_paths": 0,
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}

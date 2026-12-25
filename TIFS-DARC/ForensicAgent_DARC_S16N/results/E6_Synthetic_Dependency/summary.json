@@ -1,0 +1,273 @@
+{
+  "status": "E6_COMPLETE_SYNTHETIC_ONLY",
+  "calibration_trials": 6000,
+  "test_trials": 15000,
+  "matched_scenarios": 5,
+  "fixed_calibrated_d": 1.0,
+  "adaptive_policy": {
+    "no_within_pairs": 1.0,
+    "low": 0.5,
+    "medium": 0.0,
+    "high": 1.0
+  },
+  "exact_replica_invariance": true,
+  "clean_results": [
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "RawWeighted",
+      "n": 15000,
+      "accuracy": 0.6191333333333333,
+      "macro_f1": 0.6214287851128802,
+      "coverage": 0.6489333333333334,
+      "selective_risk": 0.28292582699815083,
+      "decisive_errors": 2754,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "Canonical",
+      "n": 15000,
+      "accuracy": 0.6192666666666666,
+      "macro_f1": 0.6215768669750287,
+      "coverage": 0.6488,
+      "selective_risk": 0.28277846280312374,
+      "decisive_errors": 2752,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "DARC-fixed",
+      "n": 15000,
+      "accuracy": 0.6376666666666667,
+      "macro_f1": 0.6431617138667625,
+      "coverage": 0.6168666666666667,
+      "selective_risk": 0.2545120501458986,
+      "decisive_errors": 2355,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "GroupBalanced",
+      "n": 15000,
+      "accuracy": 0.6444,
+      "macro_f1": 0.6480630272935048,
+      "coverage": 0.6352666666666666,
+      "selective_risk": 0.25648021828103684,
+      "decisive_errors": 2444,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "CalibratedFixed",
+      "n": 15000,
+      "accuracy": 0.6444,
+      "macro_f1": 0.6480630272935048,
+      "coverage": 0.6352666666666666,
+      "selective_risk": 0.25648021828103684,
+      "decisive_errors": 2444,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "AdaptiveDARC",
+      "n": 15000,
+      "accuracy": 0.6556,
+      "macro_f1": 0.658520486140025,
+      "coverage": 0.6414,
+      "selective_risk": 0.25028583307348506,
+      "decisive_errors": 2408,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "KnownRhoDiagnostic",
+      "n": 15000,
+      "accuracy": 0.6426,
+      "macro_f1": 0.6474353081395715,
+      "coverage": 0.6234,
+      "selective_risk": 0.2532349481338894,
+      "decisive_errors": 2368,
+      "decision_change_rate": 0.0
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "method": "StrictUnanimity",
+      "n": 15000,
+      "accuracy": 0.309,
+      "macro_f1": 0.2737897345964303,
+      "coverage": 0.221,
+      "selective_risk": 0.5559577677224736,
+      "decisive_errors": 1843,
+      "decision_change_rate": 0.0
+    }
+  ],
+  "clean_paired": [
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "comparator": "GroupBalanced",
+      "n": 15000,
+      "accuracy_delta": 0.0112,
+      "ci95_low": 0.007732614441924339,
+      "ci95_high": 0.01466738555807566,
+      "first_only_correct": 437,
+      "second_only_correct": 269
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "comparator": "CalibratedFixed",
+      "n": 15000,
+      "accuracy_delta": 0.0112,
+      "ci95_low": 0.007732614441924339,
+      "ci95_high": 0.01466738555807566,
+      "first_only_correct": 437,
+      "second_only_correct": 269
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "comparator": "DARC-fixed",
+      "n": 15000,
+      "accuracy_delta": 0.017933333333333332,
+      "ci95_low": 0.014436385524392251,
+      "ci95_high": 0.021430281142274413,
+      "first_only_correct": 495,
+      "second_only_correct": 226
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "comparator": "Canonical",
+      "n": 15000,
+      "accuracy_delta": 0.036333333333333336,
+      "ci95_low": 0.030969135335232812,
+      "ci95_high": 0.04169753133143386,
+      "first_only_correct": 1125,
+      "second_only_correct": 580
+    },
+    {
+      "regime": "ALL",
+      "rho": "ALL",
+      "scenario": "clean",
+      "comparator": "RawWeighted",
+      "n": 15000,
+      "accuracy_delta": 0.03646666666666667,
+      "ci95_low": 0.031099518085972097,
+      "ci95_high": 0.04183381524736124,
+      "first_only_correct": 1127,
+      "second_only_correct": 580
+    }
+  ],
+  "adaptive_discount_counts": [
+    {
+      "scenario": "clean",
+      "d": 0.0,
+      "n": 2880
+    },
+    {
+      "scenario": "clean",
+      "d": 0.5,
+      "n": 6507
+    },
+    {
+      "scenario": "clean",
+      "d": 1.0,
+      "n": 5613
+    },
+    {
+      "scenario": "conflicting_group",
+      "d": 0.0,
+      "n": 4423
+    },
+    {
+      "scenario": "conflicting_group",
+      "d": 0.5,
+      "n": 3487
+    },
+    {
+      "scenario": "conflicting_group",
+      "d": 1.0,
+      "n": 7090
+    },
+    {
+      "scenario": "drop_half",
+      "d": 0.0,
+      "n": 1645
+    },
+    {
+      "scenario": "drop_half",
+      "d": 0.5,
+      "n": 6482
+    },
+    {
+      "scenario": "drop_half",
+      "d": 1.0,
+      "n": 6873
+    },
+    {
+      "scenario": "exact_replica_20",
+      "d": 0.0,
+      "n": 2880
+    },
+    {
+      "scenario": "exact_replica_20",
+      "d": 0.5,
+      "n": 6507
+    },
+    {
+      "scenario": "exact_replica_20",
+      "d": 1.0,
+      "n": 5613
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "d": 0.0,
+      "n": 4793
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "d": 0.5,
+      "n": 4881
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "d": 1.0,
+      "n": 5326
+    }
+  ],
+  "independent_real_cases": false,
+  "notes": [
+    "Distinct synthetic seeds, same exposed E4 simulator family. Not real-case validation.",
+    "Adaptive bins and grid fixed before test, tuning only on clean calibration packets.",
+    "KnownRho is an oracle-parameter diagnostic, not deployable or optimal.",
+    "Adaptive statistic is not a correlation estimate; do not transfer calibrated parameters to real evidence.",
+    "Paired intervals descriptive and unadjusted for multiplicity."
+  ],
+  "output_hashes": {
+    "calibration.json": "1dcdd53c3b41dbbfa7643cb56510e1f6cf162e7225d1a5b44d0a6dd45aa200de",
+    "comparison.csv": "1feac2c0be1c3f22977cea1dcec2862384f0c0c7d5d464c0757eed50228f41ea",
+    "paired.csv": "aa1606eeb5135690527a73a1916196ac76614db7471057e7527c5b7ea3f73b9c",
+    "predictions.csv": "46cf948028b288ac6a5c233bf80dcf0cced26278ab9d15c6dbb2f8f0409f85b2"
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "status": "E8S_STRESS_COMPLETE",
+  "claims": 100,
+  "scenarios": 9,
+  "methods": 6,
+  "method_decisions": 5400,
+  "new_llm_calls": 0,
+  "prediction_sha256": "de4d4a2e8824ef4add85c54119924e38f1202b993d3cca616102176cf5388a4f",
+  "reference_sha256": "d8255f9b380a792952331bb770e83539df0fb492fd4147cf126855884c8c5dea",
+  "stress_metrics_sha256": "aba0054ecf98db23724721b9799605c195595a3c404b082342d90e931c4c008f",
+  "independent_human_validation": false,
+  "synthetic_perturbations": true,
+  "metrics": [
+    {
+      "scenario": "clean",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "clean",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "clean",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "clean",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "clean",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "clean",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.83,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.725,
+      "original_reference_agreement_eligible": 0.7875
+    },
+    {
+      "scenario": "exact_replica_5",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_5",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_5",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_5",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_5",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_5",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.83,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.725,
+      "original_reference_agreement_eligible": 0.7875
+    },
+    {
+      "scenario": "exact_replica_10",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_10",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_10",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_10",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_10",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_10",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.83,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.725,
+      "original_reference_agreement_eligible": 0.7875
+    },
+    {
+      "scenario": "exact_replica_20",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_20",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_20",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_20",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_20",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "exact_replica_20",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.83,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.725,
+      "original_reference_agreement_eligible": 0.7875
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.75,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.9,
+      "original_reference_agreement_eligible": 0.6875
+    },
+    {
+      "scenario": "same_group_copy_20",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.83,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.725,
+      "original_reference_agreement_eligible": 0.7875
+    },
+    {
+      "scenario": "conflicting_group",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflicting_group",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflicting_group",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflicting_group",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflicting_group",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflicting_group",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.8055555555555556,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_replica_20",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.38,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 1.0,
+      "original_reference_agreement_eligible": 0.1527777777777778
+    },
+    {
+      "scenario": "conflict_replica_20",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_replica_20",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_replica_20",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_replica_20",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_replica_20",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_same_group_20",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.38,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 1.0,
+      "original_reference_agreement_eligible": 0.1527777777777778
+    },
+    {
+      "scenario": "conflict_same_group_20",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_same_group_20",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.38,
+      "flip_rate_eligible": 1.0,
+      "coverage_eligible": 1.0,
+      "original_reference_agreement_eligible": 0.1527777777777778
+    },
+    {
+      "scenario": "conflict_same_group_20",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_same_group_20",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "conflict_same_group_20",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 72,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.0,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.18055555555555555
+    },
+    {
+      "scenario": "evidence_removal",
+      "method": "RawVote",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.9,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.25
+    },
+    {
+      "scenario": "evidence_removal",
+      "method": "StrictUnanimity",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.9,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.25
+    },
+    {
+      "scenario": "evidence_removal",
+      "method": "Canonical",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.9,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.25
+    },
+    {
+      "scenario": "evidence_removal",
+      "method": "GroupBalanced",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.9,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.25
+    },
+    {
+      "scenario": "evidence_removal",
+      "method": "DARC-fixed",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.9,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.25
+    },
+    {
+      "scenario": "evidence_removal",
+      "method": "DARC-gated",
+      "all_claims": 100,
+      "eligible_claims": 80,
+      "accuracy_all": 0.4,
+      "flip_rate_eligible": 0.725,
+      "coverage_eligible": 0.0,
+      "original_reference_agreement_eligible": 0.25
+    }
+  ],
+  "limitations": [
+    "Cached model judgments",
+    "Synthetic dependency groups",
+    "No new forensic artifacts",
+    "Original labels may not describe altered conflicting evidence packets",
+    "Conflict replication measured against the unreplicated conflict condition"
+  ]
+}

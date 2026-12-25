@@ -1,0 +1,4 @@
+Model,Scope acc.,Stance acc.,Same recall,False same,True-same stance acc.
+Qwen2.5-7B,6.97,54.31,84.29,3.47,88.57
+Qwen2.5-3B,84.42,9.68,47.14,3.47,51.43
+Llama3.1-8B,8.38,19.95,94.29,7.72,51.43

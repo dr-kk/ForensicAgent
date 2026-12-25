@@ -1,0 +1,6 @@
+baseline,gated_only_correct,baseline_only_correct,accuracy_delta,mcnemar_exact_p
+RawVote,1,0,0.01,1.0
+StrictUnanimity,1,0,0.01,1.0
+Canonical,1,0,0.01,1.0
+GroupBalanced,1,0,0.01,1.0
+DARC-fixed,1,0,0.01,1.0

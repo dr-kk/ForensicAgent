@@ -1,0 +1,7 @@
+Method,Clean,Replica,Correlated,Drop,Conflict
+RawWeighted,61.91,63.52,63.52,60.42,56.93
+Canonical,61.93,61.93,63.53,60.47,56.93
+DARC-fixed,63.77,63.77,63.05,60.47,48.83
+GroupBalanced,64.44,64.44,63.91,61.31,43.19
+AdaptiveDARC,65.56,65.56,66.37,61.75,50.71
+StrictUnanimity,30.90,30.90,30.90,34.76,24.31

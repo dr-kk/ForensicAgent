@@ -1,0 +1,99 @@
+{
+  "status": "SENSITIVITY_COMPLETE",
+  "models": 3,
+  "claims": 140,
+  "configurations": 210,
+  "total_decisions": 29400,
+  "risk_coverage_points": 42,
+  "delta_invariance": [
+    {
+      "model": "qwen2.5_7b",
+      "scope_mode": "UNGATED",
+      "max_margin_difference": 5.551115123125783e-17,
+      "delta_invariant": true
+    },
+    {
+      "model": "qwen2.5_7b",
+      "scope_mode": "GATED",
+      "max_margin_difference": 0.0,
+      "delta_invariant": true
+    },
+    {
+      "model": "qwen2.5_3b",
+      "scope_mode": "UNGATED",
+      "max_margin_difference": 0.0,
+      "delta_invariant": true
+    },
+    {
+      "model": "qwen2.5_3b",
+      "scope_mode": "GATED",
+      "max_margin_difference": 0.0,
+      "delta_invariant": true
+    },
+    {
+      "model": "llama3.1_8b",
+      "scope_mode": "UNGATED",
+      "max_margin_difference": 1.1102230246251565e-16,
+      "delta_invariant": true
+    },
+    {
+      "model": "llama3.1_8b",
+      "scope_mode": "GATED",
+      "max_margin_difference": 0.0,
+      "delta_invariant": true
+    }
+  ],
+  "baseline_reproduction": [
+    {
+      "model": "qwen2.5_7b",
+      "scope_mode": "UNGATED",
+      "max_margin_error": 0.0,
+      "prediction_mismatches": 0
+    },
+    {
+      "model": "qwen2.5_7b",
+      "scope_mode": "GATED",
+      "max_margin_error": 0.0,
+      "prediction_mismatches": 0
+    },
+    {
+      "model": "qwen2.5_3b",
+      "scope_mode": "UNGATED",
+      "max_margin_error": 0.0,
+      "prediction_mismatches": 0
+    },
+    {
+      "model": "qwen2.5_3b",
+      "scope_mode": "GATED",
+      "max_margin_error": 0.0,
+      "prediction_mismatches": 0
+    },
+    {
+      "model": "llama3.1_8b",
+      "scope_mode": "UNGATED",
+      "max_margin_error": 0.0,
+      "prediction_mismatches": 0
+    },
+    {
+      "model": "llama3.1_8b",
+      "scope_mode": "GATED",
+      "max_margin_error": 0.0,
+      "prediction_mismatches": 0
+    }
+  ],
+  "input_prediction_hashes": {
+    "qwen2.5_7b": "1b973289e09a7ba8f1c92b8cbe0bfe43608a3f7a0179c5d3dc16f53d5530fe88",
+    "qwen2.5_3b": "bab908cb43da0f7253b4027c48624c19178ffb16905208ec1397db6a62e6490d",
+    "llama3.1_8b": "32e4bd460cd29b0df53d6d794b0277b003f6605c02cf4aa079212eb65c0eb86c"
+  },
+  "new_llm_calls": 0,
+  "original_predictions_modified": false,
+  "independent_human_validation": false,
+  "limitations": [
+    "Single dependency group per claim",
+    "Exploratory threshold sensitivity",
+    "No threshold selected for independent testing",
+    "Graph-derived diagnostic references",
+    "No independent forensic validation"
+  ]
+}
