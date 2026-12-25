@@ -1,0 +1,99 @@
+﻿[
+    {
+        "name":  "gemma4:31b-cloud",
+        "model":  "gemma4:31b-cloud",
+        "remote_model":  "gemma4:31b",
+        "remote_host":  "https://ollama.com",
+        "modified_at":  "2026-09-12T20:21:14.2191386+05:30",
+        "size":  312,
+        "digest":  "ef09f235533c96cd75e8deed88c628335cb69e2b3ce96275d0d7a67fe9887aba",
+        "details":  {
+                        "parent_model":  "",
+                        "format":  "",
+                        "family":  "",
+                        "families":  null,
+                        "parameter_size":  "32.7B",
+                        "quantization_level":  "BF16",
+                        "context_length":  262144,
+                        "embedding_length":  5376
+                    },
+        "capabilities":  [
+                             "completion",
+                             "thinking",
+                             "tools",
+                             "vision"
+                         ]
+    },
+    {
+        "name":  "llama3.1:8b",
+        "model":  "llama3.1:8b",
+        "modified_at":  "2026-09-08T14:34:00.6161183+05:30",
+        "size":  4920753328,
+        "digest":  "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+        "details":  {
+                        "parent_model":  "",
+                        "format":  "gguf",
+                        "family":  "llama",
+                        "families":  [
+                                         "llama"
+                                     ],
+                        "parameter_size":  "8.0B",
+                        "quantization_level":  "Q4_K_M",
+                        "context_length":  131072,
+                        "embedding_length":  4096,
+                        "runner":  "ggml"
+                    },
+        "capabilities":  [
+                             "completion",
+                             "tools"
+                         ]
+    },
+    {
+        "name":  "qwen2.5:3b",
+        "model":  "qwen2.5:3b",
+        "modified_at":  "2026-09-06T13:55:18.402855+05:30",
+        "size":  1929912432,
+        "digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details":  {
+                        "parent_model":  "",
+                        "format":  "gguf",
+                        "family":  "qwen2",
+                        "families":  [
+                                         "qwen2"
+                                     ],
+                        "parameter_size":  "3.1B",
+                        "quantization_level":  "Q4_K_M",
+                        "context_length":  32768,
+                        "embedding_length":  2048,
+                        "runner":  "ggml"
+                    },
+        "capabilities":  [
+                             "completion",
+                             "tools"
+                         ]
+    },
+    {
+        "name":  "qwen2.5:7b",
+        "model":  "qwen2.5:7b",
+        "modified_at":  "2026-09-06T13:48:24.8270664+05:30",
+        "size":  4683087332,
+        "digest":  "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+        "details":  {
+                        "parent_model":  "",
+                        "format":  "gguf",
+                        "family":  "qwen2",
+                        "families":  [
+                                         "qwen2"
+                                     ],
+                        "parameter_size":  "7.6B",
+                        "quantization_level":  "Q4_K_M",
+                        "context_length":  32768,
+                        "embedding_length":  3584,
+                        "runner":  "ggml"
+                    },
+        "capabilities":  [
+                             "completion",
+                             "tools"
+                         ]
+    }
+]
